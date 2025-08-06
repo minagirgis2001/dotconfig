@@ -1,0 +1,66 @@
+window:
+  padding:
+    x: 10
+    y: 10
+  dynamic_padding: true
+  decorations: buttonless
+  opacity: 0.85  # This makes the background transparent (0.0 is fully transparent, 1.0 is opaque)
+  
+font:
+  normal:
+    family: "JetBrainsMono Nerd Font"  # You can change this to your preferred font
+    style: Regular
+  bold:
+    style: Bold
+  italic:
+    style: Italic
+  bold_italic:
+    style: Bold Italic
+  size: 14.0
+
+# Catppuccin Mocha theme
+colors:
+  # Default colors
+  primary:
+    background: '#1E1E2E'
+    foreground: '#CDD6F4'
+
+  # Normal colors
+  normal:
+    black:   '#45475A'
+    red:     '#F38BA8'
+    green:   '#A6E3A1'
+    yellow:  '#F9E2AF'
+    blue:    '#89B4FA'
+    magenta: '#F5C2E7'
+    cyan:    '#94E2D5'
+    white:   '#BAC2DE'
+
+  # Bright colors
+  bright:
+    black:   '#585B70'
+    red:     '#F38BA8'
+    green:   '#A6E3A1'
+    yellow:  '#F9E2AF'
+    blue:    '#89B4FA'
+    magenta: '#F5C2E7'
+    cyan:    '#94E2D5'
+    white:   '#A6ADC8'
+
+cursor:
+  style:
+    shape: Block
+    blinking: On
+  blink_interval: 750
+
+selection:
+  save_to_clipboard: true
+
+shell:
+  program: /bin/zsh  # Change this if you use a different shell
+
+key_bindings:
+  - { key: N, mods: Command, action: SpawnNewInstance }
+  - { key: Q, mods: Command, action: Quit }
+  - { key: W, mods: Command, action: Quit }
+  - { key: F, mods: Command|Control, action: ToggleFullscreen }
